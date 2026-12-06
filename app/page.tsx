@@ -8,6 +8,7 @@ const webDesign: WorkItem[] = [
   { src: "/images/franklin.png", title: "Franklin Telephone Company", category: "Website Design", href: "https://www.franklintelephone.com/" },
   { src: "/images/americanstripes.png", title: "American Stripes", category: "Website Design", href: "https://www.americanstripes.llc" },
   { src: "/images/bitspace.png", title: "Bitspace", category: "Website Design", href: "https://bitspace.ink" },
+  { src: "/images/rust-radar.png", title: "rust-radar", category: "Website Design", href: "https://rust-radar.bitspace.ink" },
 ];
 
 const artWork: WorkItem[] = [
