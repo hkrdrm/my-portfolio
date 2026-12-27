@@ -27,6 +27,7 @@ const artWork: WorkItem[] = [
   { src: "/images/peeps3.png", title: "Chillin' With My Peeps", category: "Branding", contain: true },
   { src: "/images/yeettone.png", title: "Yeet", category: "Illustration", contain: true },
   { src: "/images/skrrtcolors.png", title: "Skrrt", category: "Illustration" },
+  { src: "/images/bear.png", title: "Dancing Bear", category: "Illustration", contain: true },
   { src: "/images/badfish-on-wood.jpg", title: "Badfish on Woodgrain", category: "Illustration" },
   { src: "/images/badfish2.jpg", title: "Badfish", category: "Illustration" },
   { src: "/images/badfish.jpg", title: "Badfish T-Shirt", category: "Apparel" },
