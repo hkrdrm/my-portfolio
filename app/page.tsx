@@ -30,6 +30,7 @@ const artWork: WorkItem[] = [
   { src: "/images/bear.png", title: "Dancing Bear", category: "Illustration", contain: true },
   { src: "/images/bitspace-studio.png", title: "Bitspace Studio", category: "Branding", contain: true },
   { src: "/images/wtaf.png", title: "#WTAF", category: "Illustration", contain: true },
+  { src: "/images/wave-portal.png", title: "Wave to Portal", category: "Illustration", contain: true },
   { src: "/images/badfish-on-wood.jpg", title: "Badfish on Woodgrain", category: "Illustration" },
   { src: "/images/badfish2.jpg", title: "Badfish", category: "Illustration" },
   { src: "/images/badfish.jpg", title: "Badfish T-Shirt", category: "Apparel" },
